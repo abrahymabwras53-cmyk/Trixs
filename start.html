@@ -1,0 +1,12 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0;background:#0a3330;color:#f4efe2;font:17px/1.7 system-ui,sans-serif;display:flex;flex-direction:column;gap:14px;padding:32px 20px}
+h1{color:#e0b45a;text-align:center;font-size:44px;margin:0}button,input{font:inherit;padding:12px;border-radius:10px;border:1px solid #e0b45a}
+button{background:#e0b45a;color:#231a05;font-weight:700}input{background:#0003;color:#f4efe2;text-align:center;direction:ltr}p{margin:0;color:#a9c4bd;font-size:14px}</style>
+<h1>تركس</h1>
+<button onclick="App.host()">أنا صاحب الغرفة</button>
+<p>شغّل نقطة الاتصال أولاً، أو كونوا على نفس الواي فاي.</p>
+<hr style="width:100%;border-color:#fff2">
+<input id="ip" inputmode="decimal" placeholder="عنوان صاحب الغرفة">
+<button onclick="App.join(ip.value.trim())">ادخل عند صاحبي</button>
+<p>العنوان يتعبّى لحاله إذا كنت على نقطة اتصاله. وإلا خذه من شاشة غرفته.</p>
+<script>ip.value=App.gateway()</script></html>
